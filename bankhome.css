@@ -1,0 +1,29 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.button{
+    border: 5px solid black;
+    height: 400px;
+    width: 400px;
+    padding: 50px;
+    padding-left: 45px;
+    background-color: orangered;
+    
+}
+button{
+    height: 40px;
+    width:400px;
+    font-size: 25px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.container{
+    
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+}

@@ -1,0 +1,43 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    
+}
+.container{
+    border: 5px solid black;
+    height: 500px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top:100px;
+    left:420px;
+    background-color: orangered;
+    justify-content: center;
+    align-items: center;
+}
+#name{
+    height: 40px;
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+#pin{
+    height: 40px;
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+#btn{
+    height: 30px;
+    width: 80px;
+    border-radius: 5px;
+}
+#para{
+    color: black;
+    font-size: larger;
+}
